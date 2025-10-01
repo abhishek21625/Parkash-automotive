@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact Parkash Automotive Industries for inquiries, quotes, and partnership opportunities">
+    <title>Contact Us - Parkash Automotive Industries</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+
+<body>
+    <!-- Navigation  -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="Images/parkash-automotive-logo.png" alt="" style="height: 60px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quality.html">Quality</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="clients.html">Clients</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="infrastructure.html">Infrastructure</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="manufacturing.html">Manufacturing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header  -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h1>Contact Us</h1>
+                    <p class="hero-intro">Get in touch with our team for inquiries, quotes, or partnership opportunities
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section  -->
+    <section class="section">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-7">
+                    <h2 class="mb-4">Send Us a Message</h2>
+                    <form id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="firstName" class="form-label">First Name *</label>
+                                <input type="text" class="form-control" id="firstName" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="lastName" class="form-label">Last Name *</label>
+                                <input type="text" class="form-control" id="lastName" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" id="phone">
+                            </div>
+                            <div class="col-12">
+                                <label for="company" class="form-label">Company Name</label>
+                                <input type="text" class="form-control" id="company">
+                            </div>
+                            <div class="col-12">
+                                <label for="subject" class="form-label">Subject *</label>
+                                <select class="form-select" id="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="quote">Request a Quote</option>
+                                    <option value="product">Product Inquiry</option>
+                                    <option value="quality">Quality Documentation</option>
+                                    <option value="partnership">Partnership Opportunity</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="formMessage" class="alert mt-3" style="display:none;"></div>
+                </div>
+
+                <div class="col-lg-5">
+                    <h2 class="mb-4">Contact Information</h2>
+
+                    <div class="feature-card mb-4">
+                        <h5><i class="bi bi-geo-alt-fill text-primary me-2"></i>Address</h5>
+                        <p class="text-secondary mb-0">
+                            Parkash Automotive Industries (P) Ltd.<br>
+                            Plot no 708/Sector 69,
+                            IMT, <br> Faridabad - 121004(HR)
+                            India
+                        </p>
+                    </div>
+
+                    <div class="feature-card mb-4">
+                        <h5><i class="bi bi-telephone-fill text-primary me-2"></i>Phone</h5>
+                        <p class="text-secondary mb-0">
+                            Mr. Vinesh Gumber<br>
+                            Phone: 98103 20140<br>
+                        </p>
+                    </div>
+
+                    <div class="feature-card mb-4">
+                        <h5><i class="bi bi-envelope-fill text-primary me-2"></i>Email</h5>
+                        <p class="text-secondary mb-0">
+                            General: <a href="" class="text-decoration-none">vinesh.gumber@paipl.com</a><br>
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h5><i class="bi bi-clock-fill text-primary me-2"></i>Business Hours</h5>
+                        <p class="text-secondary mb-0">
+                            Monday - Friday: 9:00 AM - 6:00 PM<br>
+                            Saturday: 9:00 AM - 2:00 PM<br>
+                            Sunday: Closed
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section  -->
+    <section class="section bg-surface">
+        <div class="container">
+            <div class="section-title">
+                <h2>Visit Our Facility</h2>
+                <p>Schedule a tour to see our manufacturing capabilities firsthand</p>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="ratio ratio-21x9 rounded shadow">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.1234567890!2d76.7794179!3d30.7046486!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDQyJzE2LjgiTiA3NsKwNDYnNDUuOSJF!5e0!3m2!1sen!2sin!4v1234567890"
+                            style="border:0;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer  -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <img src="Images/parkash-automotive-logo.png" alt="Parkash Automotive Industries"
+                        class="img-fluid mb-3" style="height: 80px;">
+                    <p class="text-white-50">Leading manufacturer of precision automotive components since 1989.
+                        Committed to quality, innovation, and customer satisfaction.</p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-lg-0">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="quality.html">Quality</a>
+                        <li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="clients.html">Clients</a></li>
+                        <li><a href="infrastructure.html">Infrastructure</a></li>
+                        <li><a href="manufacturing.html">Manufacturing</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4 mb-lg-0">
+                    <h5>Products</h5>
+                    <ul>
+                        <li><a href="products.html#sheet-metal">Sheet Metal Components</a></li>
+                        <li><a href="products.html#gaskets">Automotive Gaskets</a></li>
+                        <li><a href="products.html#shims">Precision Shims</a></li>
+                        <li><a href="products.html#washers">Washers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5>Contact Info</h5>
+                    <ul>
+                        <li><i class="bi bi-geo-alt me-2"></i>Plot no 708/Sector 69,
+                            IMT, Faridabad - 121004(HR)
+                            India</li>
+                        <li><i class="bi bi-telephone me-2"></i>+91 98103 20140</li>
+                        <li><i class="bi bi-envelope me-2"></i>vinesh.gumber@paipl.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Parkash Automotive Industries (P) Ltd. All rights reserved | Designed & Developed By <a
+                        href="https://brandingwaale.com/">Brandingwaale Webtech</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+
+</html>
